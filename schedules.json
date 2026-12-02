@@ -1,0 +1,18 @@
+[
+  {
+    "make": "*",
+    "model": "*",
+    "years": null,
+    "source": "General guidance (typical intervals, not your bike's official schedule)",
+    "sourceURL": null,
+    "tasks": [
+      { "type": "oilChange",  "everyMiles": 6000,  "everyMonths": 12, "note": "Oil and filter." },
+      { "type": "chain",      "everyMiles": 500,   "everyMonths": null, "note": "Clean, lube and check slack." },
+      { "type": "brakes",     "everyMiles": null,  "everyMonths": 24, "note": "Brake fluid and pads." },
+      { "type": "coolant",    "everyMiles": null,  "everyMonths": 24, "note": "Liquid-cooled bikes only." },
+      { "type": "airFilter",  "everyMiles": 12000, "everyMonths": null, "note": null },
+      { "type": "sparkPlugs", "everyMiles": 12000, "everyMonths": null, "note": null },
+      { "type": "inspection", "everyMiles": null,  "everyMonths": 12, "note": "NY annual inspection. Check the date on your sticker." }
+    ]
+  }
+]

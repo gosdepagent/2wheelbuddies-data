@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sample-weekly-meetup",
+    "title": "SAMPLE weekly meetup (replace me)",
+    "category": "meetup",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "repeatsWeekly": true,
+    "location": "Put the real place name here",
+    "address": null,
+    "description": "Sample entry. Replace it with a real event.",
+    "link": null
+  },
+  {
+    "id": "sample-ride",
+    "title": "SAMPLE group ride (replace me)",
+    "category": "ride",
+    "date": "2026-12-13",
+    "time": "11:00",
+    "repeatsWeekly": false,
+    "location": "Put the real meeting point here",
+    "address": null,
+    "description": "Sample entry. Replace it with a real event.",
+    "link": null
+  },
+  {
+    "id": "sample-track-day",
+    "title": "SAMPLE track day (replace me)",
+    "category": "trackDay",
+    "date": "2027-03-20",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Put the real track name here",
+    "address": null,
+    "description": "Sample entry. Replace it with a real event.",
+    "link": "https://example.com"
+  }
+]
