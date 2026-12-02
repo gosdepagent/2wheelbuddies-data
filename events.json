@@ -34,5 +34,17 @@
     "address": null,
     "description": "Sample entry. Replace it with a real event.",
     "link": "https://example.com"
+  } ,
+  {
+    "id": "2WT",
+    "title": "tweo wheel tuesdasy ",
+    "category": "meetup",
+    "date": "2026-12-31",
+    "time": "11:00",
+    "repeatsWeekly": false,
+    "location": "55 Water st",
+    "address": null,
+    "description": "descr",
+    "link": null
   }
 ]
