@@ -1,17 +1,5 @@
 [
   {
-    "id": "d76-toys-run-2026-12-06",
-    "title": "13th Annual Toys Run Motorcycle Ride",
-    "category": "ride",
-    "date": "2026-12-06",
-    "time": "13:00",
-    "repeatsWeekly": false,
-    "location": "Woodhaven, NY",
-    "address": null,
-    "description": "Charity toys run motorcycle ride in Woodhaven, NY.",
-    "link": "https://d76riders.com/events/13th-annual-toys-run-motorcycle-ride"
-  },
-  {
     "id": "bkn-rock-ride-2026-12-06",
     "title": "Blue Knights NYC & NJ XV Annual Rock Ride",
     "category": "ride",
@@ -22,6 +10,18 @@
     "address": null,
     "description": "Annual Rock Ride hosted by Blue Knights NYC & NJ (8:00 AM - 4:00 PM).",
     "link": "https://www.bikernation.biz/pages/motorcycle-event/blue-knights-nyc-nj-xv-annual-rock-ride"
+  },
+  {
+    "id": "d76-toys-run-2026-12-06",
+    "title": "13th Annual Toys Run Motorcycle Ride",
+    "category": "ride",
+    "date": "2026-12-06",
+    "time": "13:00",
+    "repeatsWeekly": false,
+    "location": "Woodhaven, NY",
+    "address": null,
+    "description": "Charity toys run motorcycle ride in Woodhaven, NY.",
+    "link": "https://d76riders.com/events/13th-annual-toys-run-motorcycle-ride"
   },
   {
     "id": "displaced-second-thursdays-2026-12-10",
@@ -36,18 +36,6 @@
     "link": "https://www.displacedmotoco.com/events"
   },
   {
-    "id": "displaced-filthy-friday-2026-12-11",
-    "title": "Filthy Friday at Displaced Motoco",
-    "category": "meetup",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "repeatsWeekly": true,
-    "location": "Displaced Motoco",
-    "address": "173 Coffey St, Brooklyn, NY 11231",
-    "description": "Friday night garage hangout at Displaced Motoco (8:00 PM - 11:00 PM).",
-    "link": "https://www.displacedmotoco.com/events/filthy-friday-december-11"
-  },
-  {
     "id": "hd-utica-santa-2026-12-11",
     "title": "H-D Utica Santa is Coming to Town",
     "category": "meetup",
@@ -58,6 +46,18 @@
     "address": "4870 Commercial Dr, New York Mills, NY",
     "description": "Holiday event at Harley-Davidson of Utica.",
     "link": "https://stateride.info/motorcycle-events/new-york"
+  },
+  {
+    "id": "displaced-filthy-friday-2026-12-11",
+    "title": "Filthy Friday at Displaced Motoco",
+    "category": "meetup",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "repeatsWeekly": true,
+    "location": "Displaced Motoco",
+    "address": "173 Coffey St, Brooklyn, NY 11231",
+    "description": "Friday night garage hangout at Displaced Motoco (8:00 PM - 11:00 PM).",
+    "link": "https://www.displacedmotoco.com/events/filthy-friday-december-11"
   },
   {
     "id": "ice-racing-elmira-2026-12-12",
@@ -108,18 +108,6 @@
     "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
   },
   {
-    "id": "spitzies-feb-2027-02-06",
-    "title": "Spitzie's February Cool Bikes and Hot Breakfast",
-    "category": "meetup",
-    "date": "2027-02-06",
-    "time": null,
-    "repeatsWeekly": false,
-    "location": "Albany, NY",
-    "address": null,
-    "description": "February Cool Bikes and Hot Breakfast meetup in Albany, NY.",
-    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
-  },
-  {
     "id": "red-barn-winter-bbq-2027-02-06",
     "title": "Red Barn Riders Annual Winter BBQ & 10th Anniversary Party",
     "category": "meetup",
@@ -129,6 +117,18 @@
     "location": "East Durham, NY",
     "address": null,
     "description": "Annual Winter BBQ & 10th Anniversary Party in East Durham, NY.",
+    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
+  },
+  {
+    "id": "spitzies-feb-2027-02-06",
+    "title": "Spitzie's February Cool Bikes and Hot Breakfast",
+    "category": "meetup",
+    "date": "2027-02-06",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Albany, NY",
+    "address": null,
+    "description": "February Cool Bikes and Hot Breakfast meetup in Albany, NY.",
     "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
   },
   {
@@ -144,6 +144,30 @@
     "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
   },
   {
+    "id": "njmp-riders-club-thunderbolt-2027-04-15",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 1",
+    "category": "trackDay",
+    "date": "2027-04-15",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Apr 15-16, 2027).",
+    "link": "https://njmp.com/event-calendar/category/thunderbolt/"
+  },
+  {
+    "id": "njmp-riders-club-thunderbolt-2027-04-16",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 2",
+    "category": "trackDay",
+    "date": "2027-04-16",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Apr 15-16, 2027).",
+    "link": "https://njmp.com/event-calendar/category/thunderbolt/"
+  },
+  {
     "id": "d76-ifrd-2027-05-01",
     "title": "International Female Ride Day 2027 - New York",
     "category": "ride",
@@ -154,6 +178,18 @@
     "address": null,
     "description": "International Female Ride Day 2027 event in New York.",
     "link": "https://d76riders.com/events/international-female-ride-day-2027-new-york"
+  },
+  {
+    "id": "njmp-riders-club-advanced-2027-05-27",
+    "title": "NJMP Riders Club Advanced+ (Thunderbolt)",
+    "category": "trackDay",
+    "date": "2027-05-27",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Advanced+ motorcycle track day with NJMP Riders Club on Thunderbolt.",
+    "link": "https://njmp.com/event/njmp-riders-club-advanced-thunderbolt/2027-05-27/"
   },
   {
     "id": "americade-2027-06-02",
@@ -168,15 +204,135 @@
     "link": "https://d76riders.com/events/americade-2027-motorcycle-rally"
   },
   {
-    "id": "njmp-thunderbolt-2027-08-30",
+    "id": "njmp-riders-club-tempest-2027-06-04",
+    "title": "NJMP Riders Club (Tempest Raceway)",
+    "category": "trackDay",
+    "date": "2027-06-04",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Tempest Raceway)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Mini-moto / kart track session hosted by NJMP Riders Club at Tempest Raceway.",
+    "link": "https://njmp.com/event/njmp-riders-club-tempest/"
+  },
+  {
+    "id": "evolve-gt-thunderbolt-2027-07-10",
+    "title": "Evolve GT (Thunderbolt) - Day 1",
+    "category": "trackDay",
+    "date": "2027-07-10",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Evolve GT motorcycle track day & training on Thunderbolt Raceway (Jul 10-11, 2027).",
+    "link": "https://njmp.com/event/evolve-gt-thunderbolt/2027-07-10/"
+  },
+  {
+    "id": "evolve-gt-thunderbolt-2027-07-11",
+    "title": "Evolve GT (Thunderbolt) - Day 2",
+    "category": "trackDay",
+    "date": "2027-07-11",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Evolve GT motorcycle track day & training on Thunderbolt Raceway (Jul 10-11, 2027).",
+    "link": "https://njmp.com/event/evolve-gt-thunderbolt/2027-07-10/"
+  },
+  {
+    "id": "njmp-riders-club-thunderbolt-2027-08-07",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 1",
+    "category": "trackDay",
+    "date": "2027-08-07",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Aug 7-8, 2027).",
+    "link": "https://njmp.com/event/njmp-riders-club-thunderbolt/2027-08-07/"
+  },
+  {
+    "id": "njmp-riders-club-thunderbolt-2027-08-08",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 2",
+    "category": "trackDay",
+    "date": "2027-08-08",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Aug 7-8, 2027).",
+    "link": "https://njmp.com/event/njmp-riders-club-thunderbolt/2027-08-07/"
+  },
+  {
+    "id": "njmp-riders-club-vip-2027-08-25",
+    "title": "NJMP Riders Club VIP (Thunderbolt)",
+    "category": "trackDay",
+    "date": "2027-08-25",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "VIP motorcycle track day with NJMP Riders Club on Thunderbolt.",
+    "link": "https://njmp.com/event/njmp-riders-club-vip-thunderbolt/2027-08-25/"
+  },
+  {
+    "id": "n2-track-days-thunderbolt-2027-08-30",
     "title": "N2 Track Days (Thunderbolt)",
     "category": "trackDay",
     "date": "2027-08-30",
     "time": null,
     "repeatsWeekly": false,
     "location": "New Jersey Motorsports Park (Thunderbolt)",
-    "address": null,
-    "description": "N2 Track Days motorcycle track session at NJMP Thunderbolt.",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "N2 Track Days motorcycle track session on Thunderbolt Raceway.",
     "link": "https://njmp.com/event/n2-track-days-thunderbolt/2027-08-30/"
+  },
+  {
+    "id": "njmp-riders-club-thunderbolt-2027-09-15",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 1",
+    "category": "trackDay",
+    "date": "2027-09-15",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Sep 15-16, 2027).",
+    "link": "https://njmp.com/event/njmp-riders-club-thunderbolt/2027-09-15/"
+  },
+  {
+    "id": "njmp-riders-club-thunderbolt-2027-09-16",
+    "title": "NJMP Riders Club (Thunderbolt) - Day 2",
+    "category": "trackDay",
+    "date": "2027-09-16",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Thunderbolt Raceway (Sep 15-16, 2027).",
+    "link": "https://njmp.com/event/njmp-riders-club-thunderbolt/2027-09-15/"
+  },
+  {
+    "id": "njmp-riders-club-lightning-2027-10-16",
+    "title": "NJMP Riders Club (Lightning) - Day 1",
+    "category": "trackDay",
+    "date": "2027-10-16",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Lightning)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Lightning Raceway (Oct 16-17, 2027).",
+    "link": "https://njmp.com/event-calendar/category/lightning/page/6/"
+  },
+  {
+    "id": "njmp-riders-club-lightning-2027-10-17",
+    "title": "NJMP Riders Club (Lightning) - Day 2",
+    "category": "trackDay",
+    "date": "2027-10-17",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Lightning)",
+    "address": "8000 Dividing Creek Rd, Millville, NJ 08332",
+    "description": "Motorcycle track day hosted by NJMP Riders Club on Lightning Raceway (Oct 16-17, 2027).",
+    "link": "https://njmp.com/event-calendar/category/lightning/page/6/"
   }
 ]
