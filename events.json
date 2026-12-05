@@ -1,53 +1,5 @@
 [
   {
-    "id": "23",
-    "title": "NY Ride NYC",
-    "category": "meetup",
-    "date": "2027-01-01",
-    "time": "11:00",
-    "repeatsWeekly": true,
-    "location": "55 Water St, New York, NY, 11001",
-    "address": null,
-    "description": "NY RIDE FIRST ONE WOW OWO",
-    "link": null
-  },
-  {
-    "id": "sample-ride",
-    "title": "SAMPLE group ride (replace me)",
-    "category": "ride",
-    "date": "2026-12-13",
-    "time": "11:00",
-    "repeatsWeekly": false,
-    "location": "Put the real meeting point here",
-    "address": null,
-    "description": "Sample entry. Replace it with a real event.",
-    "link": null
-  },
-  {
-    "id": "sample-track-day",
-    "title": "SAMPLE track day (replace me)",
-    "category": "trackDay",
-    "date": "2027-03-20",
-    "time": null,
-    "repeatsWeekly": false,
-    "location": "Put the real track name here",
-    "address": null,
-    "description": "Sample entry. Replace it with a real event.",
-    "link": "https://example.com"
-  },
-  {
-    "id": "2WT",
-    "title": "Two Wheel Tuesday",
-    "category": "meetup",
-    "date": "2026-12-31",
-    "time": "11:00",
-    "repeatsWeekly": false,
-    "location": "55 Water st",
-    "address": null,
-    "description": "descr",
-    "link": null
-  },
-  {
     "id": "d76-toys-run-2026-12-06",
     "title": "13th Annual Toys Run Motorcycle Ride",
     "category": "ride",
@@ -72,6 +24,30 @@
     "link": "https://www.bikernation.biz/pages/motorcycle-event/blue-knights-nyc-nj-xv-annual-rock-ride"
   },
   {
+    "id": "displaced-second-thursdays-2026-12-10",
+    "title": "Red Hook Second Thursdays Artist Hang Out",
+    "category": "meetup",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "repeatsWeekly": false,
+    "location": "Displaced Motoco",
+    "address": "173 Coffey St, Brooklyn, NY 11231",
+    "description": "Evening artist hangout at Displaced Motoco in Red Hook, Brooklyn (6:00 PM - 8:00 PM).",
+    "link": "https://www.displacedmotoco.com/events"
+  },
+  {
+    "id": "displaced-filthy-friday-2026-12-11",
+    "title": "Filthy Friday at Displaced Motoco",
+    "category": "meetup",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "repeatsWeekly": true,
+    "location": "Displaced Motoco",
+    "address": "173 Coffey St, Brooklyn, NY 11231",
+    "description": "Friday night garage hangout at Displaced Motoco (8:00 PM - 11:00 PM).",
+    "link": "https://www.displacedmotoco.com/events/filthy-friday-december-11"
+  },
+  {
     "id": "hd-utica-santa-2026-12-11",
     "title": "H-D Utica Santa is Coming to Town",
     "category": "meetup",
@@ -80,20 +56,8 @@
     "repeatsWeekly": false,
     "location": "New York Mills, NY",
     "address": "4870 Commercial Dr, New York Mills, NY",
-    "description": "Holiday event at H-D Utica.",
+    "description": "Holiday event at Harley-Davidson of Utica.",
     "link": "https://stateride.info/motorcycle-events/new-york"
-  },
-  {
-    "id": "d76-ladies-night-2026-12-11",
-    "title": "Ladies Night Out Paint & Sip",
-    "category": "meetup",
-    "date": "2026-12-11",
-    "time": null,
-    "repeatsWeekly": false,
-    "location": "New York",
-    "address": null,
-    "description": "Ladies Night Out Paint & Sip listed near NY events.",
-    "link": "https://d76riders.com/events/international-female-ride-day-2027-new-york"
   },
   {
     "id": "ice-racing-elmira-2026-12-12",
@@ -116,8 +80,20 @@
     "repeatsWeekly": false,
     "location": "New York Mills, NY",
     "address": "4870 Commercial Dr, New York Mills, NY",
-    "description": "Bad Santa Bike Night at H-D Utica.",
+    "description": "Bad Santa Bike Night at Harley-Davidson of Utica.",
     "link": "https://stateride.info/motorcycle-events/new-york"
+  },
+  {
+    "id": "polar-bear-sloatsburg-2026-12-27",
+    "title": "Polar Bear Grand Tour - Sloatsburg, NY",
+    "category": "ride",
+    "date": "2026-12-27",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Cooper's Tavern, Sloatsburg, NY",
+    "address": null,
+    "description": "Winter Polar Bear Grand Tour checkpoint ride to Cooper's Tavern in Sloatsburg, NY.",
+    "link": "https://polarbeargrandtour.com/pics.htm"
   },
   {
     "id": "spitzies-jan-2027-01-09",
@@ -168,16 +144,16 @@
     "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
   },
   {
-    "id": "njmp-thunderbolt-2027-08-30",
-    "title": "N2 Track Days (Thunderbolt)",
-    "category": "trackDay",
-    "date": "2027-08-30",
+    "id": "d76-ifrd-2027-05-01",
+    "title": "International Female Ride Day 2027 - New York",
+    "category": "ride",
+    "date": "2027-05-01",
     "time": null,
     "repeatsWeekly": false,
-    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "location": "New York, NY",
     "address": null,
-    "description": "N2 Track Days motorcycle track session at NJMP Thunderbolt. NJMP Riders Club also lists 2027 schedule dates.",
-    "link": "https://njmp.com/event/n2-track-days-thunderbolt/2027-08-30/"
+    "description": "International Female Ride Day 2027 event in New York.",
+    "link": "https://d76riders.com/events/international-female-ride-day-2027-new-york"
   },
   {
     "id": "americade-2027-06-02",
@@ -190,5 +166,17 @@
     "address": null,
     "description": "44th Annual Americade Motorcycle Rally (Jun 2-5, 2027) in Lake George, NY.",
     "link": "https://d76riders.com/events/americade-2027-motorcycle-rally"
+  },
+  {
+    "id": "njmp-thunderbolt-2027-08-30",
+    "title": "N2 Track Days (Thunderbolt)",
+    "category": "trackDay",
+    "date": "2027-08-30",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": null,
+    "description": "N2 Track Days motorcycle track session at NJMP Thunderbolt.",
+    "link": "https://njmp.com/event/n2-track-days-thunderbolt/2027-08-30/"
   }
 ]
