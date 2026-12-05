@@ -1,14 +1,14 @@
 [
   {
     "id": "23",
-    "title": "NY Ride NYC ",
+    "title": "NY Ride NYC",
     "category": "meetup",
     "date": "2027-01-01",
     "time": "11:00",
     "repeatsWeekly": true,
-    "location": "55 water St, New York, NY, 11001",
+    "location": "55 Water St, New York, NY, 11001",
     "address": null,
-    "description": "NY RIDE FIRST ONE WOW OWO ",
+    "description": "NY RIDE FIRST ONE WOW OWO",
     "link": null
   },
   {
@@ -34,10 +34,10 @@
     "address": null,
     "description": "Sample entry. Replace it with a real event.",
     "link": "https://example.com"
-  } ,
+  },
   {
     "id": "2WT",
-    "title": "tweo wheel tuesdasy ",
+    "title": "Two Wheel Tuesday",
     "category": "meetup",
     "date": "2026-12-31",
     "time": "11:00",
@@ -48,15 +48,147 @@
     "link": null
   },
   {
-    "id": "2WT",
-    "title": "tweo wheel tuesdasy ",
-    "category": "meetup",
-    "date": "2026-12-31",
-    "time": "11:00",
+    "id": "d76-toys-run-2026-12-06",
+    "title": "13th Annual Toys Run Motorcycle Ride",
+    "category": "ride",
+    "date": "2026-12-06",
+    "time": "13:00",
     "repeatsWeekly": false,
-    "location": "55 Water st",
+    "location": "Woodhaven, NY",
     "address": null,
-    "description": "descr",
-    "link": null
+    "description": "Charity toys run motorcycle ride in Woodhaven, NY.",
+    "link": "https://d76riders.com/events/13th-annual-toys-run-motorcycle-ride"
+  },
+  {
+    "id": "bkn-rock-ride-2026-12-06",
+    "title": "Blue Knights NYC & NJ XV Annual Rock Ride",
+    "category": "ride",
+    "date": "2026-12-06",
+    "time": "08:00",
+    "repeatsWeekly": false,
+    "location": "Bell Works",
+    "address": null,
+    "description": "Annual Rock Ride hosted by Blue Knights NYC & NJ (8:00 AM - 4:00 PM).",
+    "link": "https://www.bikernation.biz/pages/motorcycle-event/blue-knights-nyc-nj-xv-annual-rock-ride"
+  },
+  {
+    "id": "hd-utica-santa-2026-12-11",
+    "title": "H-D Utica Santa is Coming to Town",
+    "category": "meetup",
+    "date": "2026-12-11",
+    "time": "10:00",
+    "repeatsWeekly": false,
+    "location": "New York Mills, NY",
+    "address": "4870 Commercial Dr, New York Mills, NY",
+    "description": "Holiday event at H-D Utica.",
+    "link": "https://stateride.info/motorcycle-events/new-york"
+  },
+  {
+    "id": "d76-ladies-night-2026-12-11",
+    "title": "Ladies Night Out Paint & Sip",
+    "category": "meetup",
+    "date": "2026-12-11",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New York",
+    "address": null,
+    "description": "Ladies Night Out Paint & Sip listed near NY events.",
+    "link": "https://d76riders.com/events/international-female-ride-day-2027-new-york"
+  },
+  {
+    "id": "ice-racing-elmira-2026-12-12",
+    "title": "Xtreme International Ice Racing - Round 1: Elmira, NY",
+    "category": "trackDay",
+    "date": "2026-12-12",
+    "time": "17:00",
+    "repeatsWeekly": false,
+    "location": "LECOM Event Center",
+    "address": "155 N Main St, Elmira, NY",
+    "description": "Motorcycle ice racing round 1 at LECOM Event Center.",
+    "link": "https://stateride.info/motorcycle-events/new-york"
+  },
+  {
+    "id": "hd-utica-bad-santa-2026-12-18",
+    "title": "H-D Utica Bad Santa Bike Night",
+    "category": "meetup",
+    "date": "2026-12-18",
+    "time": "17:00",
+    "repeatsWeekly": false,
+    "location": "New York Mills, NY",
+    "address": "4870 Commercial Dr, New York Mills, NY",
+    "description": "Bad Santa Bike Night at H-D Utica.",
+    "link": "https://stateride.info/motorcycle-events/new-york"
+  },
+  {
+    "id": "spitzies-jan-2027-01-09",
+    "title": "Spitzie's January Cool Bikes and Hot Breakfast",
+    "category": "meetup",
+    "date": "2027-01-09",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Albany, NY",
+    "address": null,
+    "description": "Cool Bikes and Hot Breakfast meetup in Albany, NY.",
+    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
+  },
+  {
+    "id": "spitzies-feb-2027-02-06",
+    "title": "Spitzie's February Cool Bikes and Hot Breakfast",
+    "category": "meetup",
+    "date": "2027-02-06",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Albany, NY",
+    "address": null,
+    "description": "February Cool Bikes and Hot Breakfast meetup in Albany, NY.",
+    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
+  },
+  {
+    "id": "red-barn-winter-bbq-2027-02-06",
+    "title": "Red Barn Riders Annual Winter BBQ & 10th Anniversary Party",
+    "category": "meetup",
+    "date": "2027-02-06",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "East Durham, NY",
+    "address": null,
+    "description": "Annual Winter BBQ & 10th Anniversary Party in East Durham, NY.",
+    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
+  },
+  {
+    "id": "motorcyclepedia-swap-2027-02-21",
+    "title": "2027 Motorcyclepedia Swap Meet",
+    "category": "meetup",
+    "date": "2027-02-21",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Newburgh, NY",
+    "address": null,
+    "description": "2027 Motorcyclepedia Swap Meet in Newburgh, NY.",
+    "link": "https://www.cyclefish.com/motorcycle_events/NEW+YORK"
+  },
+  {
+    "id": "njmp-thunderbolt-2027-08-30",
+    "title": "N2 Track Days (Thunderbolt)",
+    "category": "trackDay",
+    "date": "2027-08-30",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "New Jersey Motorsports Park (Thunderbolt)",
+    "address": null,
+    "description": "N2 Track Days motorcycle track session at NJMP Thunderbolt. NJMP Riders Club also lists 2027 schedule dates.",
+    "link": "https://njmp.com/event/n2-track-days-thunderbolt/2027-08-30/"
+  },
+  {
+    "id": "americade-2027-06-02",
+    "title": "Americade 2027 Motorcycle Rally",
+    "category": "ride",
+    "date": "2027-06-02",
+    "time": null,
+    "repeatsWeekly": false,
+    "location": "Lake George, NY",
+    "address": null,
+    "description": "44th Annual Americade Motorcycle Rally (Jun 2-5, 2027) in Lake George, NY.",
+    "link": "https://d76riders.com/events/americade-2027-motorcycle-rally"
   }
 ]
