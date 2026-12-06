@@ -1,0 +1,16 @@
+[
+  {
+    "file": "bajaj-pulsar",
+    "make": "Bajaj",
+    "models": ["Pulsar"],
+    "makeAliases": ["Баджадж", "Баджаж"],
+    "modelAliases": ["Пульсар"]
+  },
+  {
+    "file": "ducati-monster",
+    "make": "Ducati",
+    "models": ["Monster 696", "Monster 796", "Monster 797", "Monster 1100", "Monster 1100 Evo"],
+    "makeAliases": ["Дукати", "Ducatti"],
+    "modelAliases": ["Монстр 696", "Монстр 796", "Монстр 797", "Монстр 1100", "M696", "M796", "M797", "M1100"]
+  }
+]
