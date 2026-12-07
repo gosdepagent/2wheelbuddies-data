@@ -16,8 +16,37 @@
   {
     "file": "ducati-panigale-v4",
     "make": "Ducati",
-    "models": ["Panigale", "Panigale V4"],
+    "models": ["Panigale V4", "Panigale V4 S", "Panigale V4 R"],
     "makeAliases": ["Дукати", "Ducatti"],
-    "modelAliases": ["v4"]
+    "modelAliases": ["Панигале V4", "Панигале В4", "Panigale В4"]
+  },
+  {
+    "file": "yamaha-xsr900",
+    "make": "Yamaha",
+    "models": ["XSR900", "XSR700", "XSR125", "XSR155"],
+    "makeAliases": ["Ямаха"],
+    "modelAliases": ["ХСР900", "ХСР700", "XSR 900", "XSR 700"]
+  },
+  {
+    "file": "yamaha-r",
+    "make": "Yamaha",
+    "models": ["YZF-R125", "YZF-R15", "YZF-R25", "YZF-R3", "YZF-R6", "YZF-R7"],
+    "makeAliases": ["Ямаха"],
+    "modelAliases": ["R125", "R15", "R25", "R3", "R6", "R7", "Р125", "Р15", "Р3", "Р6", "Р7"]
+  },
+  {
+    "file": "yamaha-r1",
+    "make": "Yamaha",
+    "models": ["YZF-R1", "YZF-R1M"],
+    "makeAliases": ["Ямаха"],
+    "modelAliases": ["R1", "R1M", "Р1"]
+  },
+  {
+    "file": "yamaha-mt09",
+    "make": "Yamaha",
+    "models": ["MT-09", "MT-09 SP", "FZ-09"],
+    "makeAliases": ["Ямаха"],
+    "modelAliases": ["МТ-09", "МТ09", "FZ09"]
   }
 ]
+
